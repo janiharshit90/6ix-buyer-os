@@ -24,17 +24,17 @@
     "admin:bootstrap": "node --env-file=.env.local scripts/invite-bootstrap-admin.mts"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^1.10.0",
+    "@anthropic-ai/sdk": "^1.14.0",
     "@base-ui/react": "^1.9.0",
     "@supabase/ssr": "^0.12.7",
-    "@supabase/supabase-js": "^2.119.1",
+    "@supabase/supabase-js": "^2.119.2",
     "class-variance-authority": "^0.7.1",
     "cn": "^0.5.2",
     "htmlparser2": "^12.0.0",
-    "inngest": "^4.26.2",
-    "lucide-react": "^1.75.0",
+    "inngest": "^4.27.0",
+    "lucide-react": "^1.84.0",
     "next": "16.4.6",
-    "postgres": "^4.1.1",
+    "postgres": "^4.2.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "server-only": "^0.0.1",
@@ -44,7 +44,7 @@
   "devDependencies": {
     "@playwright/test": "^1.65.1",
     "@tailwindcss/turbopack": "4.3.5",
-    "@types/node": "^24.19.2",
+    "@types/node": "^24.19.4",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
@@ -52,11 +52,11 @@
     "inngest-cli": "^1.53.0",
     "prettier": "^3.10.1",
     "prettier-plugin-tailwindcss": "^0.8.1",
-    "shadcn": "^4.23.0",
-    "supabase": "^3.2.0",
+    "shadcn": "^4.23.1",
+    "supabase": "^3.4.0",
     "tailwindcss": "4.3.5",
     "typescript": "^6",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   },
   "packageManager": "pnpm@12.21.0",
   "engines": {
